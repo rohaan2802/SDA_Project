@@ -1,4 +1,4 @@
-# Inventory Management (SDA) — Java Swing POS and Banking Lab
+# Inventory Management System (SDA) — Java Swing POS and Banking Lab
 
 Software Design & Architecture project: a **layered Java Swing inventory system** (login, products, stock, suppliers, users, reports) persisted in MySQL via a singleton JDBC `DBHandler`, plus a pharmacy **POS prototype**, an in-memory **PakTrust Bank** console, NetBeans/IntelliJ module trees, and SDA design PDFs.
 
